@@ -23,12 +23,10 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/HTML5_Badge.svg/1280px-HTML5_Badge.svg.png" width="3%">  <img src="https://cdn-icons-png.flaticon.com/512/732/732190.png" width="3%">  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Unofficial_JavaScript_logo_2.svg/960px-Unofficial_JavaScript_logo_2.svg.png" width="3%"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/PHP-logo.svg/1280px-PHP-logo.svg.png" width=3%>  <img src="https://quantumzeitgeist.com/wp-content/uploads/pythoned.png" width=3%><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/dart-programming-language-icon.png" width=3%>
  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/ISO_C%2B%2B_Logo.svg/1920px-ISO_C%2B%2B_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" width="3%">
  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968313.png" width="3%">
-<h6> Projects that i finished</h6>
-
- 
-<a href='https://github.com/Samugusto/You-Well'>``YouWell``</a>
- |
-<a href='https://github.com/Samugusto/databee'>``DataBee``</a>
+ <details>
+<summary><h6> Projects that i finished</h6></summary>
+<a href="https://devsbee.com.br/youwell/"><img src="./assets/beea-banner.svg" width="100%" alt="YouWell by DevsBee"></a>
+ </details>
 <hr width="5%">
 <h6>"Per aspera, ad astra 💫"</h6>
 </td>
