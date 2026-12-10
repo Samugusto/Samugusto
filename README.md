@@ -25,7 +25,7 @@
  <img src="https://cdn-icons-png.flaticon.com/512/5968/5968313.png" width="3%">
  <details>
 <summary><h6> Projects that i finished</h6></summary>
-<a href="https://devsbee.com.br/youwell/"><img src="./assets/beea-banner.svg" width="60%" alt="YouWell by DevsBee"></a>
+<a href="https://devsbee.com.br/youwell/"><img src="./assets/beea-banner.svg" width="70%" alt="YouWell by DevsBee"></a>
  </details>
 <hr width="5%">
 <h6>"Per aspera, ad astra 💫"</h6>
